@@ -1,0 +1,44 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-sourcepath
+'C:/Users/2438043/eclipse-workspace/project-root/child/src/main/java;C:/Users/2438043/eclipse-workspace/project-root/child/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/2438043/eclipse-workspace/project-root/child/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'child 0.0.1-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'child 0.0.1-SNAPSHOT API'
+child
+C:\Users\2438043\eclipse-workspace\project-root\child\src\main\java = 1756869576969
+C:\Users\2438043\eclipse-workspace\project-root\child\target\generated-sources\annotations = 1756869887251
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\allclasses-index.html = 1756870148525
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\allpackages-index.html = 1756870148533
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\copy.svg = 1756870148679
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\element-list = 1756870148418
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\help-doc.html = 1756870148624
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\index-all.html = 1756870148584
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\index.html = 1756870148607
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\link.svg = 1756870148696
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\member-search-index.js = 1756870148564
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\module-search-index.js = 1756870148540
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\overview-tree.html = 1756870148479
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\package-search-index.js = 1756870148548
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\script.js = 1756870148663
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\search-page.js = 1756870148716
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\search.html = 1756870148595
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\search.js = 1756870148710
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\stylesheet.css = 1756870148647
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\tag-search-index.js = 1756870148570
+C:\Users\2438043\eclipse-workspace\project-root\child\target\apidocs\type-search-index.js = 1756870148556
